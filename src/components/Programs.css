@@ -1,0 +1,313 @@
+/* src/components/Programs.css - Simplified version */
+.programs {
+  background-color: var(--secondary-gray);
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.program-card {
+  background: var(--primary-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 450px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.program-card:hover {
+  border-color: var(--primary-gold);
+  box-shadow: 0 10px 30px rgba(201, 163, 74, 0.1);
+  transform: translateY(-5px);
+}
+
+.program-card:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--primary-gold);
+}
+
+.program-header {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.program-header h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: var(--primary-black);
+  font-weight: 700;
+}
+
+.program-schedule {
+  color: var(--primary-gold);
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: rgba(201, 163, 74, 0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.program-timings {
+  background: var(--secondary-gray);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.timing-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.timing-item:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.timing-icon {
+  color: var(--primary-gold);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.timing-text {
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.program-features {
+  list-style: none;
+  margin-bottom: 25px;
+  flex: 1;
+  padding-left: 5px;
+}
+
+.program-features li {
+  padding: 10px 0;
+  padding-left: 32px;
+  position: relative;
+  color: var(--text-dark);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.program-features li:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  color: var(--primary-gold);
+  font-weight: bold;
+}
+
+.feature-check {
+  color: var(--primary-gold);
+  font-weight: bold;
+  margin-right: 8px;
+  font-size: 16px;
+  position: absolute;
+  left: 0;
+  top: 10px;
+}
+
+.program-button-container {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid var(--border-color);
+}
+
+.program-btn {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--primary-gold), #e0b33a);
+  border: none;
+  color: var(--primary-black);
+  box-shadow: 0 4px 12px rgba(201, 163, 74, 0.2);
+}
+
+.program-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(201, 163, 74, 0.3);
+  background: linear-gradient(135deg, #e0b33a, var(--primary-gold));
+}
+
+.program-btn:active {
+  transform: translateY(-1px);
+}
+
+/* Color-coded program schedules */
+.program-card:nth-child(1) .program-schedule {
+  background: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+}
+
+.program-card:nth-child(2) .program-schedule {
+  background: rgba(46, 204, 113, 0.1);
+  color: #2ecc71;
+}
+
+.program-card:nth-child(3) .program-schedule {
+  background: rgba(155, 89, 182, 0.1);
+  color: #9b59b6;
+}
+
+.program-card:nth-child(4) .program-schedule {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+}
+
+.program-card:nth-child(5) .program-schedule {
+  background: rgba(241, 196, 15, 0.1);
+  color: #f39c12;
+}
+
+/* Color-coded timing icons */
+.program-card:nth-child(1) .timing-icon {
+  color: #3498db;
+}
+
+.program-card:nth-child(2) .timing-icon {
+  color: #2ecc71;
+}
+
+.program-card:nth-child(3) .timing-icon {
+  color: #9b59b6;
+}
+
+.program-card:nth-child(4) .timing-icon {
+  color: #e74c3c;
+}
+
+.program-card:nth-child(5) .timing-icon {
+  color: #f39c12;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .programs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  
+  .program-card {
+    min-height: 440px;
+  }
+}
+
+@media (max-width: 992px) {
+  .programs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .program-card {
+    min-height: 480px;
+  }
+}
+
+@media (max-width: 768px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+  
+  .program-card {
+    min-height: 440px;
+    padding: 25px;
+  }
+  
+  .program-header h3 {
+    font-size: 24px;
+  }
+  
+  .program-btn {
+    height: 46px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .program-card {
+    min-height: 420px;
+    padding: 20px;
+  }
+  
+  .program-header h3 {
+    font-size: 22px;
+  }
+  
+  .program-schedule {
+    font-size: 13px;
+  }
+  
+  .program-btn {
+    height: 44px;
+    font-size: 14px;
+  }
+  
+  .timing-text {
+    font-size: 14px;
+  }
+  
+  .program-features li {
+    font-size: 14px;
+    padding: 9px 0;
+    padding-left: 30px;
+  }
+  
+  .feature-check {
+    font-size: 15px;
+    top: 9px;
+  }
+  
+  .timing-icon {
+    font-size: 16px;
+  }
+}
+
+/* Hover effects */
+.program-card:hover .program-header h3 {
+  color: var(--primary-gold);
+}
+
+.program-card:hover .program-schedule {
+  background: var(--primary-gold);
+  color: var(--primary-black);
+}
+
+.program-card:hover .timing-icon {
+  color: var(--primary-gold);
+}
+
+/* Ensure all buttons are perfectly aligned */
+.program-button-container {
+  display: flex;
+  align-items: flex-end;
+}

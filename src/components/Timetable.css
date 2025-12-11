@@ -1,0 +1,133 @@
+/* src/components/Timetable.css */
+.timetable-cta {
+  text-align: center;
+  background: var(--secondary-gray);
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.timetable-cta p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+.timetable-cta .btn {
+  font-size: 18px;
+  padding: 15px 30px;
+}
+
+.timetable-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.slots-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.slot-card {
+  background: var(--primary-white);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-gold);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.slot-time {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary-black);
+  margin-bottom: 5px;
+}
+
+.slot-days {
+  color: var(--primary-gold);
+  font-weight: 500;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.slot-batch, .slot-branch {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+
+.slot-book-btn {
+  margin-top: 15px;
+  width: 100%;
+  font-size: 14px;
+  padding: 8px 15px;
+}
+
+.branches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.branch-schedule {
+  background: var(--primary-white);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.branch-schedule h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: var(--primary-black);
+}
+
+.branch-schedule p {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+
+.branch-check-btn {
+  margin-top: 15px;
+  font-size: 14px;
+  padding: 8px 15px;
+}
+
+.timetable-note {
+  background: linear-gradient(to right, rgba(201, 163, 74, 0.1), transparent);
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-gold);
+}
+
+.timetable-note h4 {
+  margin-bottom: 15px;
+  color: var(--primary-black);
+}
+
+.timetable-note ul {
+  list-style: none;
+}
+
+.timetable-note li {
+  padding: 5px 0;
+  padding-left: 20px;
+  position: relative;
+  color: var(--text-light);
+}
+
+.timetable-note li:before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary-gold);
+}
+
+@media (max-width: 992px) {
+  .timetable-content {
+    grid-template-columns: 1fr;
+  }
+}

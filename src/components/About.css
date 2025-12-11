@@ -1,0 +1,213 @@
+/* src/components/About.css */
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-intro {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--text-dark);
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.coach-profile {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+  align-items: start;
+  background: linear-gradient(to right, rgba(201, 163, 74, 0.05), transparent);
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.photo-placeholder {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: var(--primary-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coach-icon {
+  font-size: 80px;
+}
+
+.mentor-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--primary-gold);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.coach-info h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: var(--primary-black);
+}
+
+.coach-title {
+  color: var(--primary-gold);
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.achievements {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.achievements li {
+  padding: 10px 0;
+  padding-left: 35px;
+  position: relative;
+  color: var(--text-dark);
+}
+
+.achievements li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  background: var(--primary-gold);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.coach-cta {
+  margin-top: 20px;
+}
+
+.coach-cta .btn {
+  margin-top: 15px;
+}
+
+.teaching-philosophy {
+  background: var(--primary-white);
+  border-left: 4px solid var(--primary-gold);
+  padding: 30px;
+  margin-top: 40px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.teaching-philosophy h4 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: var(--primary-black);
+}
+
+.teaching-philosophy p {
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.chess-demo {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.chess-demo h4 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: var(--primary-black);
+}
+
+.chess-board-demo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  background: var(--secondary-gray);
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.demo-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.demo-piece {
+  width: 80px;
+  height: 80px;
+  background: var(--primary-white);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: var(--primary-gold);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.demo-piece:hover {
+  transform: scale(1.1);
+}
+
+.demo-text p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary-black);
+  margin-bottom: 15px;
+}
+
+.demo-text ul {
+  list-style: none;
+  text-align: left;
+}
+
+.demo-text li {
+  padding: 8px 0;
+  padding-left: 30px;
+  position: relative;
+  color: var(--text-light);
+}
+
+.demo-text li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-gold);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .coach-profile {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .mentor-image, .photo-placeholder {
+    margin: 0 auto;
+  }
+  
+  .achievements {
+    grid-template-columns: 1fr;
+  }
+  
+  .chess-board-demo {
+    grid-template-columns: 1fr;
+  }
+  
+  .demo-board {
+    justify-content: center;
+  }
+}
