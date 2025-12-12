@@ -42,7 +42,7 @@ const About = ({ images }) => {
                 </ul>
                 <div className="coach-cta">
                   <a 
-                    href="https://wa.me/919876543210?text=Hello%20Bhushan%20Sir%2C%20I'm%20interested%20in%20chess%20coaching"
+                    href="https://wa.me/917841924841?text=Hello%20Bhushan%20Sir%2C%20I'm%20interested%20in%20chess%20coaching"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-primary"

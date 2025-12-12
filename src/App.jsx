@@ -23,7 +23,7 @@ function App() {
 
   // WhatsApp contact function
   const openWhatsApp = () => {
-    const phoneNumber = "919876543210"
+    const phoneNumber = "+917841924841"
     const message = "Hello! I'm interested in joining Bhushan Chess Academy. Can you provide more information?"
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, '_blank')

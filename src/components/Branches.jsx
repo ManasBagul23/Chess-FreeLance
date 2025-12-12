@@ -9,35 +9,35 @@ const Branches = () => {
     {
       name: 'Gangapur Road',
       address: 'Rushiraj Horizon A, Beside T Tithe Me Cafe, Near Prasad Mangal Karyalay, Shantiniketan Chowk, Gangapur Road, Nashik',
-      contact: '+91 98765 43210',
+      contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: 'https://maps.google.com/?q=20.017635,73.761826'
     },
     {
       name: 'Indira Nagar',
       address: 'Aatrey Capital, 3rd Floor, Auram Classes, Indira Nagar, Nashik',
-      contact: '+91 98765 43210',
+      contact: '+91 78419 24841',
       timings: 'Mon-Fri: 4-7 PM, Sat-Sun: 9 AM-5 PM',
       mapUrl: 'https://www.google.com/maps/place/19%C2%B059%2736.7%22N+73%C2%B042%2737.0%22E/@19.9933197,73.7080982,17z/data=!4m4!3m3!8m2!3d19.993534!4d73.7102815?entry=ttu'
     },
     {
       name: 'City Center Mall Area',
       address: '3rd Floor, City Center Mall, College Road, Nashik',
-      contact: '+91 98765 43210',
+      contact: '+91 78419 24841',
       timings: 'Mon-Fri: 4-7 PM, Sat-Sun: 9 AM-5 PM',
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('3rd Floor, City Center Mall, College Road, Nashik')}`
     },
     {
       name: 'Kamtwade',
       address: 'Plot No. 45, Kamtwade, Nashik',
-      contact: '+91 98765 43210',
+      contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5:30-8 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Plot No. 45, Kamtwade, Nashik')}`
     },
     {
       name: 'Satpur Colony',
       address: 'Near Satpur Bus Stand, Satpur, Nashik',
-      contact: '+91 98765 43210',
+      contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Near Satpur Bus Stand, Satpur, Nashik')}`
     }

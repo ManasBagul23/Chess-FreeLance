@@ -48,9 +48,9 @@ const Header = ({ openWhatsApp, images }) => {
           </nav>
 
           <div className="header-actions">
-            <a href="tel:+919876543210" className="phone-link">
+            <a href="tel:+917841924841" className="phone-link">
               <span className="phone-icon">📞</span>
-              +91 98765 43210
+              +91 78419 24841
             </a>
             <button 
               className="btn btn-primary whatsapp-btn"

@@ -114,7 +114,7 @@ const Footer = ({ images }) => {
           <div className="footer-section">
             <h4>Contact Info</h4>
             <div className="contact-details">
-              <p>📞 +91 98765 43210</p>
+              <p>📞 +91 78419 24841</p>
               <p>✉️ info@bhushanchessacademy.com</p>
               <p>📍 Head Office: Satpur Colony, Nashik</p>
             </div>

@@ -7,19 +7,19 @@ const Contact = ({ openWhatsApp }) => {
     {
       name: 'Gangapur Road',
       address: 'Rushiraj Horizon A, Beside T Tithe Me Cafe, Near Prasad Mangal Karyalay, Shantiniketan Chowk, Gangapur Road, Nashik',
-      phone: '+91 98765 43210',
+      phone: '+91 78419 24841',
       mapUrl: 'https://maps.google.com/?q=20.017635,73.761826'
     },
     {
       name: 'Indira Nagar',
       address: 'Aatrey Capital, 3rd Floor, Auram Classes, Indira Nagar, Nashik',
-      phone: '+91 98765 43210',
+      phone: '+91 78419 24841',
       mapUrl: 'https://www.google.com/maps/place/19%C2%B059%2736.7%22N+73%C2%B042%2737.0%22E/@19.9933197,73.7080982,17z/data=!4m4!3m3!8m2!3d19.993534!4d73.7102815?entry=ttu'
     },
     {
       name: 'City Center Mall Area',
       address: '3rd Floor, City Center Mall, College Road, Nashik',
-      phone: '+91 98765 43210',
+      phone: '+91 78419 24841',
       mapUrl: 'https://maps.google.com/?q=City+Center+Mall+College+Road+Nashik'
     }
   ]
@@ -52,8 +52,8 @@ const Contact = ({ openWhatsApp }) => {
                 <div className="method-icon">📞</div>
                 <h4>Phone Call</h4>
                 <p>Speak directly with our admission team</p>
-                <a href="tel:+919876543210" className="method-link">
-                  Call Now: +91 98765 43210
+                <a href="tel:+917841924841" className="method-link">
+                  Call Now: +91 78419 24841
                 </a>
               </div>
               
