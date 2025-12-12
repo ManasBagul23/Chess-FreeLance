@@ -13,7 +13,7 @@ import Footer from './components/Footer'
 
 // Import images
 import Logo from './assets/logo.jpg'
-import MentorPhoto from './assets/mentor.jpg'
+import MentorPhoto from './assets/Mentor.jpg'
 
 function App() {
   const images = {
