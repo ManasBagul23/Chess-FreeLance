@@ -10,7 +10,7 @@ const Branches = () => {
       name: 'Gangapur Road',
       address: 'Rushiraj Horizon A, Beside T Tithe Me Cafe, Near Prasad Mangal Karyalay, Shantiniketan Chowk, Gangapur Road, Nashik',
       contact: '+91 78419 24841',
-      timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
+      timings: 'Mon-Fri: 4-7 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: 'https://maps.google.com/?q=20.017635,73.761826'
     },
     {
@@ -39,7 +39,7 @@ const Branches = () => {
       address: 'Near Satpur Bus Stand, Satpur, Nashik',
       contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
-      mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Near Satpur Bus Stand, Satpur, Nashik')}`
+      mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Near Satpur Bus Stand, Ashok Nagar, Nashik')}`
     }
   ]
 

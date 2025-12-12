@@ -8,7 +8,7 @@ const Programs = ({ openWhatsApp }) => {
       title: 'Regular Batch',
       schedule: 'Monday to Friday',
       timings: ['5:00 PM - 6:30 PM', '6:30 PM - 8:00 PM'],
-      features: ['Daily 1.5 hours sessions', 'Tournament preparation', 'Weekly assessments']
+      features: ['Daily 1 hours sessions', 'Tournament preparation', 'Weekly assessments']
     },
     {
       title: 'Weekend Batch',
