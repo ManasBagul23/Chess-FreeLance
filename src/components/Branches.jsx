@@ -36,7 +36,7 @@ const Branches = () => {
     },
     {
       name: 'Satpur Colony',
-      address: 'Near Satpur Bus Stand, Satpur, Nashik',
+      address: 'Near Satpur Bus Stand,  Ashok Nagar, Nashik',
       contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Near Satpur Bus Stand, Ashok Nagar, Nashik')}`
