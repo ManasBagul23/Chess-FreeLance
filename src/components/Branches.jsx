@@ -29,10 +29,10 @@ const Branches = () => {
     },
     {
       name: 'Kamtwade',
-      address: 'Plot No. 45, Kamtwade, Nashik',
+      address: 'V. M. Fitness Unisex Gym 1st Floor, Above Little star play school, near Dhanvantari Medical college, kamatwade, nashik.',
       contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5:30-8 PM, Sat-Sun: 10 AM-6 PM',
-      mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Plot No. 45, Kamtwade, Nashik')}`
+      mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Kamtwade, Nashik')}`
     },
     {
       name: 'Ashok Nagar',
