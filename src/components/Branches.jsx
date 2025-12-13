@@ -36,7 +36,7 @@ const Branches = () => {
     },
     {
       name: 'Ashok Nagar',
-      address: 'Near Satpur Bus Stand,  Ashok Nagar, Nashik',
+      address: 'SBI Bank behind Ramshev mahadev mandir,Ashok Nagar,Satpur,Nashik',
       contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Near Satpur Bus Stand, Ashok Nagar, Nashik')}`
