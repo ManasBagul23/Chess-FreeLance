@@ -35,7 +35,7 @@ const Branches = () => {
       mapUrl: `https://maps.google.com/?q=${encodeURIComponent('Plot No. 45, Kamtwade, Nashik')}`
     },
     {
-      name: 'Satpur Colony',
+      name: 'Ashok Nagar',
       address: 'Near Satpur Bus Stand,  Ashok Nagar, Nashik',
       contact: '+91 78419 24841',
       timings: 'Mon-Fri: 5-8 PM, Sat-Sun: 10 AM-6 PM',
